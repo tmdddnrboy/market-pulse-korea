@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schemaVersion": "4.0",
-    "generatedAt": "2026-12-04T13:50:52.681Z",
+    "generatedAt": "2026-12-04T21:45:22.572Z",
     "generatedBy": "scripts/updateDashboardData.js",
     "status": "degraded",
     "dataDisclaimer": "이 데이터는 최대 30~60분 지연될 수 있으며, 일부 항목은 누락되거나 부정확할 수 있습니다. 투자 참고용 정보이며 매수·매도를 추천하지 않습니다.",
@@ -27,7 +27,7 @@
         "message": "HTTP 400: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyB7MCJh11997z9Kaw4pBzbDtH_ZwqpS8YU — {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/googl"
       }
     ],
-    "nextUpdateAt": "2026-12-04T14:20:52.681Z"
+    "nextUpdateAt": "2026-12-04T22:15:22.572Z"
   },
   "overview": {
     "id": "market_overview",
@@ -502,7 +502,39 @@
   ],
   "news": [
     {
-      "id": "rss_1796392246029_0",
+      "id": "rss_1796420715874_0",
+      "headline": "코스피보다 더 뜨겁다는 인도 증시…AI 없는 국가라서? - 더구루",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VQzBQQm1sYThrMkNyZDRTUVUyMDZvbFhBLTROckRrNVBtSGs4MmhrS3dmY3VrMTE0WXItM0tmMWE0cXJlLWFhQTNudGhQb1RqN3JTSTJvRGstRXhzYXJZS3NLTQ?oc=5\" target",
+      "insight": null,
+      "source": "더구루",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VQzBQQm1sYThrMkNyZDRTUVUyMDZvbFhBLTROckRrNVBtSGs4MmhrS3dmY3VrMTE0WXItM0tmMWE0cXJlLWFhQTNudGhQb1RqN3JTSTJvRGstRXhzYXJZS3NLTQ?oc=5",
+      "publishedAt": "2026-12-04T15:00:18.000Z",
+      "category": "macro",
+      "categoryLabel": "거시경제",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1796420715875_1",
+      "headline": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카 - 동아일보",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5DaDFlc2NERk1DTzNLWERNS3hLVF9xeVZYcGtWbThOcTF4MzZhVGNwYkFZbHg1X2pHTkxJcFVVOHQzQVVFQ2EzVTlPaWUtdmtmQ0RPdkxiWFBaQXF0eThqZ0szdEljWno1Z0NNTUg",
+      "insight": null,
+      "source": "동아일보",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DaDFlc2NERk1DTzNLWERNS3hLVF9xeVZYcGtWbThOcTF4MzZhVGNwYkFZbHg1X2pHTkxJcFVVOHQzQVVFQ2EzVTlPaWUtdmtmQ0RPdkxiWFBaQXF0eThqZ0szdEljWno1Z0NNTUgybEhVWmk2QkHSAWZBVV95cUxOYmZDak5aeEJKXzRQTTVvM2JIa190R2VkSkx1dTBrakMxRmRqSXBPRzFWaFhqRWxBTzlKcXFhWkpKWVdRSk12aGNaQ3VHaHpOQnF4SGd3bFJrTGtLNzc2d01nVWpfV1E?oc=5",
+      "publishedAt": "2026-12-04T16:40:00.000Z",
+      "category": "crypto",
+      "categoryLabel": "암호화폐",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1796420715875_2",
       "headline": "[증시-마감] 오픈AI發 불안에 코스피 급락…삼전닉스 6%대↓ - 연합인포맥스",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5KYUQwXzVFWE9CVDFTd0xtby1CUUJISE9PTDhnN0hKVkVtWWoxOEpodTZTMHpmd0h1UHUta2lyS2x3cmZGdEVSVE9DN1QtcjJlZkM5RWdxdTBCcnFNSDNMNW9ENnR3dGl6NmZqREZ",
       "insight": null,
@@ -518,7 +550,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796392246029_1",
+      "id": "rss_1796420715875_3",
       "headline": "코스피·코스닥 매도 사이드카 잇따라 발동…증시 급락 - 티제이비",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9UMTR1Mnd2RnJtVGU0T05kTkhqWUxiMmhyTTBvdEJheVlXalI4SHdmUGZyNmhRaEFqQ0NwX3pQaUFmdUw5LVlvQ2xQZ0Y2U1hMYVEyeWd2RzI2a1BSVzV5RFBVZDdweGwzdnNZMg?",
       "insight": null,
@@ -534,45 +566,13 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796392246029_2",
-      "headline": "오픈AI발 충격에 국내 증시 급락⋯코스피��코스닥 매도 사이드카 발동 - 경북신문",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlS0kxaGpGNlB0RVpWWGhUZXJQaHVxdC1rZU9OaWNjUnBpUjBqaXlxS2lYVk1RWlhnTTg3UTY5SHF5VEpkNE40TGwtZk1uUzBna2dzQ3BsWVk?oc=5\" target=\"_blank\"&gt;오픈",
-      "insight": null,
-      "source": "경북신문",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlS0kxaGpGNlB0RVpWWGhUZXJQaHVxdC1rZU9OaWNjUnBpUjBqaXlxS2lYVk1RWlhnTTg3UTY5SHF5VEpkNE40TGwtZk1uUzBna2dzQ3BsWVk?oc=5",
-      "publishedAt": "2026-12-04T06:36:05.000Z",
-      "category": "macro",
-      "categoryLabel": "거시경제",
-      "sentiment": "negative",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1796392246029_3",
-      "headline": "'오픈AI 쇼크' 韓증시 덮쳤다…코스피·코스닥 매도사이드카 발동 - 뉴시스",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE56MUs1cnlLWFBwems5UmZXTnAwMV9BbkpuSXhiUWhGazU0VFA0Y0w5M29xb0FTV2ZPT09meHNFcklsZGVLWmx2UjBQRWdkMVZNZWJiZkNaT0ZwU0dGU29QS9IBeEFVX3lxTE9Id2x",
-      "insight": null,
-      "source": "뉴시스",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56MUs1cnlLWFBwems5UmZXTnAwMV9BbkpuSXhiUWhGazU0VFA0Y0w5M29xb0FTV2ZPT09meHNFcklsZGVLWmx2UjBQRWdkMVZNZWJiZkNaT0ZwU0dGU29QS9IBeEFVX3lxTE9Id2xWNUdEdDI0U1VheU1FeHVoazFvOGhEZ1BCLVByeVZHbVlySlNBSjZrdUctS2IxOVFQTHlpT3BGNGEwWG9OdFVJOVhuaE94UlBJOUJkdjEyRWZmbTlUVG5taUVWcFVPUmtOMFE1YlJid20xY0g2cA?oc=5",
-      "publishedAt": "2026-12-04T06:02:07.000Z",
-      "category": "macro",
-      "categoryLabel": "거시경제",
-      "sentiment": "negative",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1796392246029_4",
+      "id": "rss_1796420715875_4",
       "headline": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나 - 머니투데이",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVV",
       "insight": null,
       "source": "머니투데이",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVVfeXFMTlRSeDl5TEdUZjFsRWtPQXRWWmN6OVdPUmltQ2tBR0h2YnpCdWpYaGZwOEtyNXYtOE11U0I5bzNLcF9GeWQxZ1FWbW1pem5SdnV1SUZuMkpvR0hISDhaQXlpMnR5dGw0RDJGVmpDc2c?oc=5",
-      "publishedAt": "2026-12-04T11:38:58.000Z",
+      "publishedAt": "2026-12-04T17:58:16.000Z",
       "category": "macro",
       "categoryLabel": "거시경제",
       "sentiment": "negative",
@@ -582,7 +582,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796392246868_0",
+      "id": "rss_1796420716736_0",
       "headline": "주식 투자한다면 꼭 챙겨야 할 ‘운명의 48시간’…美 금리·반도체 실적·네 마녀의 날, 다 몰렸다 [투자360] - 헤럴드경제",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nQUNMQ0pnWFYxbkIwcm1FWUlXSUc0OHRxc2UxTk9UT3QzTWtMY1F4a2hRemRmWnZiT2hKaklSb2tLNkItTlR4ZTRpRjhGMjBjMGN4TjVB?oc=5\" target=\"_blank\"&gt;주식 투자",
       "insight": null,
@@ -598,7 +598,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796392246868_1",
+      "id": "rss_1796420716736_1",
       "headline": "국채금리 5%·유가 상승에도 뉴욕증시 괜찮네…\"성장 기대\" - 머니투데이",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yVVhKb1ZnaU11VjRqaEgxXzl0OEpuaXdJc0lHLWJUSjh3LXV6YUtzOG1hd2ZHVmMzNUFSTVNGY2pqM1MxNEhIWlU4MFRfLTd3MGszajBjMi1vMVc5dkhPNWVoNnppSTcy0gFuQVV",
       "insight": null,
@@ -614,7 +614,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796392246868_2",
+      "id": "rss_1796420716736_2",
       "headline": "美 국채금리, AI 기술주 따라 출렁…2년물 4일째 상승세 - 글로벌이코노믹",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRVhyQkR5V0tDNm5rRXI1Y3BXdHExRVlQakp5c0gzQWRFWDJSOEtKUHNlUnZSSHVIOWNwWTBhSkx2dEgzcHBBUll5RjRJRGZkTTFrQ2RmTXpkNmkxRGxHekFDbEY2VHJIR0xtd1d",
       "insight": null,
@@ -630,8 +630,8 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796392246868_3",
-      "headline": "美 국채금리 일제히 상��…10년물 5% 다시 돌파 - 서울경제",
+      "id": "rss_1796420716736_3",
+      "headline": "美 국채금리 일제히 상승…10년물 5% 다시 돌파 - 서울경제",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYRnd4Tzc1Mmpld1B2bThnZ3dEbzRpX1M2aEs1V2ZBUF9RWkVpTl93VDRJOFFhMTFYa3diX0JIdlRWM3huWTkwQUlGTkU3eklnWmfSAVNBVV95cUxQX3hNcTBFOUVXVEdYLTYyRFk",
       "insight": null,
       "source": "서울경제",
@@ -646,7 +646,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796392246868_4",
+      "id": "rss_1796420716736_4",
       "headline": "주식시장에 또 악재…Citi, 1월 연준 추가 금리 인상 전망 - Investing.com 한국어",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9LU3JOUlV0T0QzUXhSSXlWSmYzcUV6aV9LUXEwS2luRWRQWFljTDRQRmhsVFlwYm9VYVlhR19uZkM1LV9pZVlVVC1XRk1vcnV0X1Y1aWpxcE56YmJ5ZGFVbXNIeDQwWVpfQ1Vrd2Z",
       "insight": null,
@@ -662,7 +662,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796392247643_0",
+      "id": "rss_1796420717515_0",
       "headline": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카 - 한겨레",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5\" t",
       "insight": null,
@@ -678,7 +678,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796392247643_1",
+      "id": "rss_1796420717515_1",
       "headline": "코스닥 매도 사이드카 발동…코스피도 5300선 위태 - 한국경제",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DNHF0aFhZZWZSakZxeGJsUHRJbkdJRDJTOTYxYV8wREZpcVdtbkV1YW5VbVZSdENZZ2l3MmRwTU5fckhHbjBKS2JYNnU4UDMyTkZxYml3YWZPdw?oc=5\" target=\"_blank\"&gt",
       "insight": null,
@@ -694,15 +694,15 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796392247643_2",
-      "headline": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락 - 헤럴드경제",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CQ0IyNks5QlI0U29UUlplc19ZN2kyTkk0V0hDeGRnM2dpam5YOE9lZU1qRDJiX2dWVVNQUDB2U2V6azdpRFlvOWdDTHdvOThXcm1DMFpR?oc=5\" target=\"_blank\"&gt;[속보] ",
+      "id": "rss_1796420717515_2",
+      "headline": "코스닥, 5%대 급락에 '매도 사이드카'…AI 수익성 우려 - 글로벌이코노믹",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEhmY2l5TWFKVDQtTzhXdnJxYkl3eEZtWllJMm5HREgxazlOOUs4a2syMDl4U1ZJdTYzYXZVTjdRTEpVS2dJYW1fVHZFbWppU1lqYlExVXBzZ21NbUxCa1FRSEliMWtnVFZVMmd",
       "insight": null,
-      "source": "헤럴드경제",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CQ0IyNks5QlI0U29UUlplc19ZN2kyTkk0V0hDeGRnM2dpam5YOE9lZU1qRDJiX2dWVVNQUDB2U2V6azdpRFlvOWdDTHdvOThXcm1DMFpR?oc=5",
-      "publishedAt": "2026-12-04T05:47:30.000Z",
-      "category": "macro",
-      "categoryLabel": "거시경제",
+      "source": "글로벌이코노믹",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEhmY2l5TWFKVDQtTzhXdnJxYkl3eEZtWllJMm5HREgxazlOOUs4a2syMDl4U1ZJdTYzYXZVTjdRTEpVS2dJYW1fVHZFbWppU1lqYlExVXBzZ21NbUxCa1FRSEliMWtnVFZVMmdtblROUUJPMHZkYjU0Sm9XMVNOb3U3VnNlQ2Zv?oc=5",
+      "publishedAt": "2026-12-04T05:58:10.000Z",
+      "category": "global",
+      "categoryLabel": "글로벌",
       "sentiment": "negative",
       "impact": "medium",
       "relatedTickers": [],
@@ -710,7 +710,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796392247643_3",
+      "id": "rss_1796420717515_3",
       "headline": "[현장+] 美 할로자임·버텍스가 만약 코스닥이었다면? - 녹색경제신문",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ESlR1ak1ZUUdxTWxCbXRWdThEOHc5eEVUY2Flb0NNbjZwTlhVVWJQX0ZtUG8xWVktdHR5dl9aT0tVOVg5aWUtOC1vSkJ5VDk5WmFtSnhmV19LTUprTENGaHhTNjZMdDhP?oc=5\" ",
       "insight": null,
@@ -726,7 +726,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796392247643_4",
+      "id": "rss_1796420717515_4",
       "headline": "[코스닥] 2.64포인트(0.35%) 오른 758.77 출발 - 서울경제",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE45YXlzUzB6V1ptTDAyemFIMDlxenRLVVZJTW5JOS1jVDZJNElzSXEzOTgzZnpMM1pyS1dlcklGcVNMQlpQSHM1TDhCRWJkay0ycFHSAVNBVV95cUxObmo2REtaX3J1ZS1Ga08tck9",
       "insight": null,
@@ -874,32 +874,32 @@
         "symbol": "SPY",
         "label": "S&P 500 ETF",
         "region": "US",
-        "price": 739.18,
-        "change": 0.32,
-        "changePercent": 0.0433,
-        "high": 740.735,
-        "low": 732.98,
-        "open": 733.1,
-        "prevClose": 738.86,
-        "updatedAt": "2026-12-04T13:50:45.775Z",
+        "price": 728.08,
+        "change": -11.1,
+        "changePercent": -1.5017,
+        "high": 736.2,
+        "low": 725.665,
+        "open": 734.11,
+        "prevClose": 739.18,
+        "updatedAt": "2026-12-04T21:45:15.601Z",
         "isMockData": false
       },
       {
         "symbol": "QQQ",
         "label": "NASDAQ 100",
         "region": "US",
-        "price": 672.16,
-        "change": 5.9,
-        "changePercent": 0.8855,
-        "high": 675.47,
-        "low": 663.42,
-        "open": 663.53,
-        "prevClose": 666.26,
-        "updatedAt": "2026-12-04T13:50:46.062Z",
+        "price": 654.41,
+        "change": -17.75,
+        "changePercent": -2.6407,
+        "high": 663.93,
+        "low": 652.0605,
+        "open": 660.76,
+        "prevClose": 672.16,
+        "updatedAt": "2026-12-04T21:45:15.896Z",
         "isMockData": false
       }
     ],
-    "collectedAt": "2026-12-04T13:50:46.826Z",
+    "collectedAt": "2026-12-04T21:45:16.663Z",
     "provider": "finnhub",
     "isMockData": false
   }
