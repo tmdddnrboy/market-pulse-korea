@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schemaVersion": "4.0",
-    "generatedAt": "2026-12-04T21:45:22.572Z",
+    "generatedAt": "2026-12-05T03:14:40.247Z",
     "generatedBy": "scripts/updateDashboardData.js",
     "status": "degraded",
     "dataDisclaimer": "이 데이터는 최대 30~60분 지연될 수 있으며, 일부 항목은 누락되거나 부정확할 수 있습니다. 투자 참고용 정보이며 매수·매도를 추천하지 않습니다.",
@@ -27,7 +27,7 @@
         "message": "HTTP 400: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyB7MCJh11997z9Kaw4pBzbDtH_ZwqpS8YU — {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/googl"
       }
     ],
-    "nextUpdateAt": "2026-12-04T22:15:22.572Z"
+    "nextUpdateAt": "2026-12-05T03:44:40.247Z"
   },
   "overview": {
     "id": "market_overview",
@@ -502,23 +502,7 @@
   ],
   "news": [
     {
-      "id": "rss_1796420715874_0",
-      "headline": "코스피보다 더 뜨겁다는 인도 증시…AI 없는 국가라서? - 더구루",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VQzBQQm1sYThrMkNyZDRTUVUyMDZvbFhBLTROckRrNVBtSGs4MmhrS3dmY3VrMTE0WXItM0tmMWE0cXJlLWFhQTNudGhQb1RqN3JTSTJvRGstRXhzYXJZS3NLTQ?oc=5\" target",
-      "insight": null,
-      "source": "더구루",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VQzBQQm1sYThrMkNyZDRTUVUyMDZvbFhBLTROckRrNVBtSGs4MmhrS3dmY3VrMTE0WXItM0tmMWE0cXJlLWFhQTNudGhQb1RqN3JTSTJvRGstRXhzYXJZS3NLTQ?oc=5",
-      "publishedAt": "2026-12-04T15:00:18.000Z",
-      "category": "macro",
-      "categoryLabel": "거시경제",
-      "sentiment": "neutral",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1796420715875_1",
+      "id": "rss_1796440473525_0",
       "headline": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카 - 동아일보",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5DaDFlc2NERk1DTzNLWERNS3hLVF9xeVZYcGtWbThOcTF4MzZhVGNwYkFZbHg1X2pHTkxJcFVVOHQzQVVFQ2EzVTlPaWUtdmtmQ0RPdkxiWFBaQXF0eThqZ0szdEljWno1Z0NNTUg",
       "insight": null,
@@ -534,7 +518,39 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796420715875_2",
+      "id": "rss_1796440473526_1",
+      "headline": "코스피보다 더 뜨겁다는 인도 증시…AI 없는 국가라서? - 더구루",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VQzBQQm1sYThrMkNyZDRTUVUyMDZvbFhBLTROckRrNVBtSGs4MmhrS3dmY3VrMTE0WXItM0tmMWE0cXJlLWFhQTNudGhQb1RqN3JTSTJvRGstRXhzYXJZS3NLTQ?oc=5\" target",
+      "insight": null,
+      "source": "더구루",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VQzBQQm1sYThrMkNyZDRTUVUyMDZvbFhBLTROckRrNVBtSGs4MmhrS3dmY3VrMTE0WXItM0tmMWE0cXJlLWFhQTNudGhQb1RqN3JTSTJvRGstRXhzYXJZS3NLTQ?oc=5",
+      "publishedAt": "2026-12-04T15:00:18.000Z",
+      "category": "macro",
+      "categoryLabel": "거시경제",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1796440473526_2",
+      "headline": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나 - 머니투데이",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVV",
+      "insight": null,
+      "source": "머니투데이",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVVfeXFMTlRSeDl5TEdUZjFsRWtPQXRWWmN6OVdPUmltQ2tBR0h2YnpCdWpYaGZwOEtyNXYtOE11U0I5bzNLcF9GeWQxZ1FWbW1pem5SdnV1SUZuMkpvR0hISDhaQXlpMnR5dGw0RDJGVmpDc2c?oc=5",
+      "publishedAt": "2026-12-05T00:04:33.000Z",
+      "category": "macro",
+      "categoryLabel": "거시경제",
+      "sentiment": "negative",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1796440473526_3",
       "headline": "[증시-마감] 오픈AI發 불안에 코스피 급락…삼전닉스 6%대↓ - 연합인포맥스",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5KYUQwXzVFWE9CVDFTd0xtby1CUUJISE9PTDhnN0hKVkVtWWoxOEpodTZTMHpmd0h1UHUta2lyS2x3cmZGdEVSVE9DN1QtcjJlZkM5RWdxdTBCcnFNSDNMNW9ENnR3dGl6NmZqREZ",
       "insight": null,
@@ -550,45 +566,13 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796420715875_3",
-      "headline": "코스피·코스닥 매도 사이드카 잇따라 발동…증시 급락 - 티제이비",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9UMTR1Mnd2RnJtVGU0T05kTkhqWUxiMmhyTTBvdEJheVlXalI4SHdmUGZyNmhRaEFqQ0NwX3pQaUFmdUw5LVlvQ2xQZ0Y2U1hMYVEyeWd2RzI2a1BSVzV5RFBVZDdweGwzdnNZMg?",
+      "id": "rss_1796440473526_4",
+      "headline": "[주간증시] 6일간의 랠리 끝낸 코스피…FOMC 앞두고 다시 시험대 - 오늘경제",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBnaklsenMxVjk4NmtsVTdURk9MU2N0Sk1GM3hhY3B0OGczRUpxejJ0elYyb1VLMk5UUWp2bW1wSW5jeG9YbUdiaG5HdVJOTkVRZnQwYVFiQ1BfQjhoOS14eVRBYjQtWXJrS0l0ZWV",
       "insight": null,
-      "source": "티제이비",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UMTR1Mnd2RnJtVGU0T05kTkhqWUxiMmhyTTBvdEJheVlXalI4SHdmUGZyNmhRaEFqQ0NwX3pQaUFmdUw5LVlvQ2xQZ0Y2U1hMYVEyeWd2RzI2a1BSVzV5RFBVZDdweGwzdnNZMg?oc=5",
-      "publishedAt": "2026-12-04T06:13:07.000Z",
-      "category": "macro",
-      "categoryLabel": "거시경제",
-      "sentiment": "negative",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1796420715875_4",
-      "headline": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나 - 머니투데이",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVV",
-      "insight": null,
-      "source": "머니투데이",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVVfeXFMTlRSeDl5TEdUZjFsRWtPQXRWWmN6OVdPUmltQ2tBR0h2YnpCdWpYaGZwOEtyNXYtOE11U0I5bzNLcF9GeWQxZ1FWbW1pem5SdnV1SUZuMkpvR0hISDhaQXlpMnR5dGw0RDJGVmpDc2c?oc=5",
-      "publishedAt": "2026-12-04T17:58:16.000Z",
-      "category": "macro",
-      "categoryLabel": "거시경제",
-      "sentiment": "negative",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1796420716736_0",
-      "headline": "주식 투자한다면 꼭 챙겨야 할 ‘운명의 48시간’…美 금리·반도체 실적·네 마녀의 날, 다 몰렸다 [투자360] - 헤럴드경제",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nQUNMQ0pnWFYxbkIwcm1FWUlXSUc0OHRxc2UxTk9UT3QzTWtMY1F4a2hRemRmWnZiT2hKaklSb2tLNkItTlR4ZTRpRjhGMjBjMGN4TjVB?oc=5\" target=\"_blank\"&gt;주식 투자",
-      "insight": null,
-      "source": "헤럴드경제",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nQUNMQ0pnWFYxbkIwcm1FWUlXSUc0OHRxc2UxTk9UT3QzTWtMY1F4a2hRemRmWnZiT2hKaklSb2tLNkItTlR4ZTRpRjhGMjBjMGN4TjVB?oc=5",
-      "publishedAt": "2026-12-01T10:40:00.000Z",
+      "source": "오늘경제",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnaklsenMxVjk4NmtsVTdURk9MU2N0Sk1GM3hhY3B0OGczRUpxejJ0elYyb1VLMk5UUWp2bW1wSW5jeG9YbUdiaG5HdVJOTkVRZnQwYVFiQ1BfQjhoOS14eVRBYjQtWXJrS0l0ZWVuYXFDVTQ?oc=5",
+      "publishedAt": "2026-12-05T02:00:00.000Z",
       "category": "fed",
       "categoryLabel": "연준",
       "sentiment": "neutral",
@@ -598,13 +582,13 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796420716736_1",
-      "headline": "국채금리 5%·유가 상승에도 뉴욕증시 괜찮네…\"성장 기대\" - 머니투데이",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yVVhKb1ZnaU11VjRqaEgxXzl0OEpuaXdJc0lHLWJUSjh3LXV6YUtzOG1hd2ZHVmMzNUFSTVNGY2pqM1MxNEhIWlU4MFRfLTd3MGszajBjMi1vMVc5dkhPNWVoNnppSTcy0gFuQVV",
+      "id": "rss_1796440474433_0",
+      "headline": "美 국채금리 일제히 상승…10년물 5% 다시 돌파 - 매일경제 마켓",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XRlZVTmMxUlJlRjhudlNIUU1VLTRNdndmQTBkekhJVUU3VkZZUkEzZTBRcmNsaTJBZ0syREFTbm9PT2FDSFpraG1PVmNvVXRmaXc?oc=5\" target=\"_blank\"&gt;美 국채금리 일제히",
       "insight": null,
-      "source": "머니투데이",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yVVhKb1ZnaU11VjRqaEgxXzl0OEpuaXdJc0lHLWJUSjh3LXV6YUtzOG1hd2ZHVmMzNUFSTVNGY2pqM1MxNEhIWlU4MFRfLTd3MGszajBjMi1vMVc5dkhPNWVoNnppSTcy0gFuQVVfeXFMT3ZwYmlQQkJVLTZ0Z192RXo0VUUwQ2s2TWxGWlBPbUF1WlVOUXd2MzVyclRPYVA0RER3TExLWmR4Mm5rQS1EOXdJOTBkRDdBU3FUZVVfT1RUbUxUZW9pN2w0bDA4WmlFbWI3MWZrLVE?oc=5",
-      "publishedAt": "2026-12-03T01:41:56.000Z",
+      "source": "매일경제 마켓",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XRlZVTmMxUlJlRjhudlNIUU1VLTRNdndmQTBkekhJVUU3VkZZUkEzZTBRcmNsaTJBZ0syREFTbm9PT2FDSFpraG1PVmNvVXRmaXc?oc=5",
+      "publishedAt": "2026-12-01T23:39:12.000Z",
       "category": "fed",
       "categoryLabel": "연준",
       "sentiment": "positive",
@@ -614,13 +598,29 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796420716736_2",
-      "headline": "美 국채금리, AI 기술주 따라 출렁…2년물 4일째 상승세 - 글로벌이코노믹",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRVhyQkR5V0tDNm5rRXI1Y3BXdHExRVlQakp5c0gzQWRFWDJSOEtKUHNlUnZSSHVIOWNwWTBhSkx2dEgzcHBBUll5RjRJRGZkTTFrQ2RmTXpkNmkxRGxHekFDbEY2VHJIR0xtd1d",
+      "id": "rss_1796440474433_1",
+      "headline": "[주식 고수] 범광진 KB자산운용 연금WM본부장 \"등락장에서 자산배분 원칙 지켜야\" - 뉴스핌",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyOTdkNDJyOHZRX1M1X1FSNWFkUWJSMzFmbEZxXy03UmR0MVBtUFNnS2IxTVd0LVpDSDZpa3ZGOU5RRzdScTc1cWNIR1hNY3Zna1g1MHJ5VG5xcTNI?oc=5\" target=\"_blank\"&",
       "insight": null,
-      "source": "글로벌이코노믹",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRVhyQkR5V0tDNm5rRXI1Y3BXdHExRVlQakp5c0gzQWRFWDJSOEtKUHNlUnZSSHVIOWNwWTBhSkx2dEgzcHBBUll5RjRJRGZkTTFrQ2RmTXpkNmkxRGxHekFDbEY2VHJIR0xtd1dIYVRHV3M0Nk1UUTJmdjlzNmI2UUxfWk1JNU8z?oc=5",
-      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "source": "뉴스핌",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyOTdkNDJyOHZRX1M1X1FSNWFkUWJSMzFmbEZxXy03UmR0MVBtUFNnS2IxTVd0LVpDSDZpa3ZGOU5RRzdScTc1cWNIR1hNY3Zna1g1MHJ5VG5xcTNI?oc=5",
+      "publishedAt": "2026-12-04T22:00:00.000Z",
+      "category": "macro",
+      "categoryLabel": "거시경제",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1796440474434_2",
+      "headline": "국고채 금리 일제히 상승…증시 강세·외국인 선물 매도 영향 - 산경투데이",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBHTmxVbG95UWdKZ1ZOQk85Q2dEV0lDQWZ1QU8tMVZpVnlhbzFHLVNqYjdPb05KUm9GY3E3Yjc0OUxQTHhIYWY5WEZkRG9mUmZoRlZtRFhyNmNFU2hjWVpET1VGV19xdHhFNnh6X09",
+      "insight": null,
+      "source": "산경투데이",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHTmxVbG95UWdKZ1ZOQk85Q2dEV0lDQWZ1QU8tMVZpVnlhbzFHLVNqYjdPb05KUm9GY3E3Yjc0OUxQTHhIYWY5WEZkRG9mUmZoRlZtRFhyNmNFU2hjWVpET1VGV19xdHhFNnh6X09YbE_SAXRBVV95cUxQXzdhakFlM3dxSEYzWlNVY1hSOFpfdDM0UjhPZ2o3emUzSHdrcDIyMnBRdXcxYW1QTzlzYUc3dVFYWkY4VlV2YnJocnpqQk1uMFNFQ1lpN3FGZF83Z25vNl9sZU8wNUhNQnZxRXBseWhZeUxCdw?oc=5",
+      "publishedAt": "2026-12-03T08:08:23.000Z",
       "category": "fed",
       "categoryLabel": "연준",
       "sentiment": "positive",
@@ -630,23 +630,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796420716736_3",
-      "headline": "美 국채금리 일제히 상승…10년물 5% 다시 돌파 - 서울경제",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYRnd4Tzc1Mmpld1B2bThnZ3dEbzRpX1M2aEs1V2ZBUF9RWkVpTl93VDRJOFFhMTFYa3diX0JIdlRWM3huWTkwQUlGTkU3eklnWmfSAVNBVV95cUxQX3hNcTBFOUVXVEdYLTYyRFk",
-      "insight": null,
-      "source": "서울경제",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYRnd4Tzc1Mmpld1B2bThnZ3dEbzRpX1M2aEs1V2ZBUF9RWkVpTl93VDRJOFFhMTFYa3diX0JIdlRWM3huWTkwQUlGTkU3eklnWmfSAVNBVV95cUxQX3hNcTBFOUVXVEdYLTYyRFk4d3pMdUpOLWpZTmw2U3YwRG9QT3M5Z0xYZ0FlZF9TVXhXTWx0RklyZHdZOEY3WVZzem9keWUtWFdrQQ?oc=5",
-      "publishedAt": "2026-12-02T07:32:21.000Z",
-      "category": "fed",
-      "categoryLabel": "연준",
-      "sentiment": "positive",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1796420716736_4",
+      "id": "rss_1796440474434_3",
       "headline": "주식시장에 또 악재…Citi, 1월 연준 추가 금리 인상 전망 - Investing.com 한국어",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9LU3JOUlV0T0QzUXhSSXlWSmYzcUV6aV9LUXEwS2luRWRQWFljTDRQRmhsVFlwYm9VYVlhR19uZkM1LV9pZVlVVC1XRk1vcnV0X1Y1aWpxcE56YmJ5ZGFVbXNIeDQwWVpfQ1Vrd2Z",
       "insight": null,
@@ -662,13 +646,13 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796420717515_0",
-      "headline": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카 - 한겨레",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5\" t",
+      "id": "rss_1796440475228_0",
+      "headline": "[마켓人] 경제개혁 운동 벌여온 김우찬 코스닥시장위원장 - 연합뉴스",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IQkpqN2kzcTVQcDI5emlYNG1kZlI2WE05V2o0ZDdhNk5RQ0IySXYxTjljcUh0NGNjSGtyZHVVMmttRnhKVjZfNzZ1R05wVW5uR3BaMFFoQWI3bU3SAWBBVV95cUxQeXhyV2U1akV",
       "insight": null,
-      "source": "한겨레",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5",
-      "publishedAt": "2026-12-04T06:11:00.000Z",
+      "source": "연합뉴스",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IQkpqN2kzcTVQcDI5emlYNG1kZlI2WE05V2o0ZDdhNk5RQ0IySXYxTjljcUh0NGNjSGtyZHVVMmttRnhKVjZfNzZ1R05wVW5uR3BaMFFoQWI3bU3SAWBBVV95cUxQeXhyV2U1akVXQjU2ZWFZQVpLUVVFS0JzNTd1ZEFQQkdLTWxncTNSdXNiZ0FVQThFcFl6b2ZNRHFDQjZSMXhqeGljSTgySWF0dlc4OGd0OGV5a0I0SUhGeEs?oc=5",
+      "publishedAt": "2026-12-04T22:00:20.000Z",
       "category": "macro",
       "categoryLabel": "거시경제",
       "sentiment": "neutral",
@@ -678,23 +662,23 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796420717515_1",
-      "headline": "코스닥 매도 사이드카 발동…코스피도 5300선 위태 - 한국경제",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DNHF0aFhZZWZSakZxeGJsUHRJbkdJRDJTOTYxYV8wREZpcVdtbkV1YW5VbVZSdENZZ2l3MmRwTU5fckhHbjBKS2JYNnU4UDMyTkZxYml3YWZPdw?oc=5\" target=\"_blank\"&gt",
+      "id": "rss_1796440475229_1",
+      "headline": "[속보] 코스닥 5% 급락…매도 사이드카 발동 - 헤럴드경제",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9COXJUdklzMHRoUHZBRWNRUFN1TTl4ZXAzWU5qLU5PdDQxWEpvQXdpSnlOdmFDT3I3SnJ0QWRxTjN3bU5VYjVfTnRpZVhZTzdEUms4WEd3?oc=5\" target=\"_blank\"&gt;[속보] ",
       "insight": null,
-      "source": "한국경제",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DNHF0aFhZZWZSakZxeGJsUHRJbkdJRDJTOTYxYV8wREZpcVdtbkV1YW5VbVZSdENZZ2l3MmRwTU5fckhHbjBKS2JYNnU4UDMyTkZxYml3YWZPdw?oc=5",
-      "publishedAt": "2026-12-04T05:24:45.000Z",
+      "source": "헤럴드경제",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9COXJUdklzMHRoUHZBRWNRUFN1TTl4ZXAzWU5qLU5PdDQxWEpvQXdpSnlOdmFDT3I3SnJ0QWRxTjN3bU5VYjVfTnRpZVhZTzdEUms4WEd3?oc=5",
+      "publishedAt": "2026-12-04T05:23:11.000Z",
       "category": "macro",
       "categoryLabel": "거시경제",
-      "sentiment": "neutral",
+      "sentiment": "negative",
       "impact": "medium",
       "relatedTickers": [],
       "provider": "google_news_rss",
       "isMockData": false
     },
     {
-      "id": "rss_1796420717515_2",
+      "id": "rss_1796440475229_2",
       "headline": "코스닥, 5%대 급락에 '매도 사이드카'…AI 수익성 우려 - 글로벌이코노믹",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEhmY2l5TWFKVDQtTzhXdnJxYkl3eEZtWllJMm5HREgxazlOOUs4a2syMDl4U1ZJdTYzYXZVTjdRTEpVS2dJYW1fVHZFbWppU1lqYlExVXBzZ21NbUxCa1FRSEliMWtnVFZVMmd",
       "insight": null,
@@ -710,7 +694,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796420717515_3",
+      "id": "rss_1796440475229_3",
       "headline": "[현장+] 美 할로자임·버텍스가 만약 코스닥이었다면? - 녹색경제신문",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ESlR1ak1ZUUdxTWxCbXRWdThEOHc5eEVUY2Flb0NNbjZwTlhVVWJQX0ZtUG8xWVktdHR5dl9aT0tVOVg5aWUtOC1vSkJ5VDk5WmFtSnhmV19LTUprTENGaHhTNjZMdDhP?oc=5\" ",
       "insight": null,
@@ -726,16 +710,16 @@
       "isMockData": false
     },
     {
-      "id": "rss_1796420717515_4",
-      "headline": "[코스닥] 2.64포인트(0.35%) 오른 758.77 출발 - 서울경제",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE45YXlzUzB6V1ptTDAyemFIMDlxenRLVVZJTW5JOS1jVDZJNElzSXEzOTgzZnpMM1pyS1dlcklGcVNMQlpQSHM1TDhCRWJkay0ycFHSAVNBVV95cUxObmo2REtaX3J1ZS1Ga08tck9",
+      "id": "rss_1796440475229_4",
+      "headline": "[속보] 코스닥 4.8% 급락…매도 사이드카 발동 - 한국경제",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqVkN4eXFDUlZUTkQzQU0xNHBHMHVFUjk0UllvcktoOWVuQlRuYXZFXzYwX1o0Z24wcXRQZHcwaTdTN1BFZTB3bDFHMzFKR04zbk5fOS1lcEpEUQ?oc=5\" target=\"_blank\"&gt",
       "insight": null,
-      "source": "서울경제",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45YXlzUzB6V1ptTDAyemFIMDlxenRLVVZJTW5JOS1jVDZJNElzSXEzOTgzZnpMM1pyS1dlcklGcVNMQlpQSHM1TDhCRWJkay0ycFHSAVNBVV95cUxObmo2REtaX3J1ZS1Ga08tck9VNlNWQTFPbUhVcTB5RW5RNkcyd3JNOTc5TGcySGtBVlVtcWlOYlFCS0QxX3ZyaXRwVnFmaFQxbWlGMA?oc=5",
-      "publishedAt": "2026-12-04T00:03:42.000Z",
+      "source": "한국경제",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqVkN4eXFDUlZUTkQzQU0xNHBHMHVFUjk0UllvcktoOWVuQlRuYXZFXzYwX1o0Z24wcXRQZHcwaTdTN1BFZTB3bDFHMzFKR04zbk5fOS1lcEpEUQ?oc=5",
+      "publishedAt": "2026-12-04T05:14:30.000Z",
       "category": "macro",
       "categoryLabel": "거시경제",
-      "sentiment": "neutral",
+      "sentiment": "negative",
       "impact": "medium",
       "relatedTickers": [],
       "provider": "google_news_rss",
@@ -756,7 +740,7 @@
       "previous": "2.8%",
       "forecast": "2.7%",
       "actual": null,
-      "dDay": "D+555",
+      "dDay": "D+556",
       "source": "mock",
       "isMockData": true
     },
@@ -773,7 +757,7 @@
       "previous": "5.25~5.50%",
       "forecast": "5.25~5.50% (동결)",
       "actual": null,
-      "dDay": "D+540",
+      "dDay": "D+541",
       "source": "mock",
       "isMockData": true
     },
@@ -790,7 +774,7 @@
       "previous": null,
       "forecast": null,
       "actual": null,
-      "dDay": "D+539",
+      "dDay": "D+540",
       "source": "mock",
       "isMockData": true
     },
@@ -807,7 +791,7 @@
       "previous": "3.4%",
       "forecast": "2.5%",
       "actual": null,
-      "dDay": "D+541",
+      "dDay": "D+542",
       "source": "mock",
       "isMockData": true
     }
@@ -881,7 +865,7 @@
         "low": 725.665,
         "open": 734.11,
         "prevClose": 739.18,
-        "updatedAt": "2026-12-04T21:45:15.601Z",
+        "updatedAt": "2026-12-05T03:14:33.051Z",
         "isMockData": false
       },
       {
@@ -895,11 +879,11 @@
         "low": 652.0605,
         "open": 660.76,
         "prevClose": 672.16,
-        "updatedAt": "2026-12-04T21:45:15.896Z",
+        "updatedAt": "2026-12-05T03:14:33.288Z",
         "isMockData": false
       }
     ],
-    "collectedAt": "2026-12-04T21:45:16.663Z",
+    "collectedAt": "2026-12-05T03:14:33.932Z",
     "provider": "finnhub",
     "isMockData": false
   }
