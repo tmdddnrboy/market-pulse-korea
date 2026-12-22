@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schemaVersion": "4.0",
-    "generatedAt": "2026-12-22T15:10:58.933Z",
+    "generatedAt": "2026-12-22T20:56:12.053Z",
     "generatedBy": "scripts/updateDashboardData.js",
     "status": "degraded",
     "dataDisclaimer": "이 데이터는 최대 30~60분 지연될 수 있으며, 일부 항목은 누락되거나 부정확할 수 있습니다. 투자 참고용 정보이며 매수·매도를 추천하지 않습니다.",
@@ -27,7 +27,7 @@
         "message": "HTTP 400: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyB7MCJh11997z9Kaw4pBzbDtH_ZwqpS8YU — {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/googl"
       }
     ],
-    "nextUpdateAt": "2026-12-22T15:40:58.933Z"
+    "nextUpdateAt": "2026-12-22T21:26:12.053Z"
   },
   "overview": {
     "id": "market_overview",
@@ -502,7 +502,7 @@
   ],
   "news": [
     {
-      "id": "rss_1797952250953_0",
+      "id": "rss_1797972965386_0",
       "headline": "[증시-마감] '산타랠리' 언제오나…'삼전닉스' 약세에 코스피 2%대 하락 - 연합인포맥스",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5rMTBxNGJsWmZySm9DTHA3LWRkVWpuZWdvUmJOSkZ5eEFlNjN0X1I2QV90ZEI1WFlqeEcxN3o0SVo2NXMtMlh4ZXRuTnZKTUNybmZrOHE3RDVlRFF1VjRfekY5QVl3MnZVQkNNSVd",
       "insight": null,
@@ -518,7 +518,23 @@
       "isMockData": false
     },
     {
-      "id": "rss_1797952250953_1",
+      "id": "rss_1797972965387_1",
+      "headline": "코스피, 미 증시 강세에 상승…5,200선 재탈환 - 연합뉴스TV",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wTHV3TTk0ZUtHaWNZVUpoc3FzekExNGo0d3dobmFCSFJsUm1Rbm5RWmZtMG1KRlhCMWdmVHBXc2JWZ0IwLVB6ZTUzMkFQcE5xbXNRMFQxWDh2T2ZQMGxJRFk4ZEJYQkU?oc=5\" t",
+      "insight": null,
+      "source": "연합뉴스TV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wTHV3TTk0ZUtHaWNZVUpoc3FzekExNGo0d3dobmFCSFJsUm1Rbm5RWmZtMG1KRlhCMWdmVHBXc2JWZ0IwLVB6ZTUzMkFQcE5xbXNRMFQxWDh2T2ZQMGxJRFk4ZEJYQkU?oc=5",
+      "publishedAt": "2026-12-21T03:35:00.000Z",
+      "category": "macro",
+      "categoryLabel": "거시경제",
+      "sentiment": "positive",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1797972965387_2",
       "headline": "유안타증권 \"산타랠리, 코스피보다 코스닥 주목\" - 연합뉴스",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE91S2NmcVEzcDdYbWswcm96M1I5UHVFMG5KVGd0bUwzamdJa2UweUYtckNONVloWlJOQm1tQWFhcUlkZjlPOEpid2dUaFpOcEtPWTNQWnNEcTJyblnSAWBBVV95cUxNVEdNNFdLQ1h",
       "insight": null,
@@ -534,7 +550,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1797952250953_2",
+      "id": "rss_1797972965387_3",
       "headline": "美 증시 올라도 힘 못받은 코스피…반도체 지수가 더 큰 영향 - 한국경제",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE44UTBqcm85VmxsZmM2RVd0aXAycmhmcU5CY3RhZ0V3NlZSbV9MalgwN2Z1S3VwU2oxTTRQdXBidzUxQThPLWN0S3hIQlFaSEU4Q01ybFVtLVl1UQ?oc=5\" target=\"_blank\"&gt",
       "insight": null,
@@ -550,29 +566,13 @@
       "isMockData": false
     },
     {
-      "id": "rss_1797952250953_3",
-      "headline": "[증시 레이더] 코스피, 美 반도체 수출통제 여파에 2.21% 급락⋯5,173선 마감 - 포커스온경제",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sUHh4TEE5bXdRMHhoazJIYl9xbGhhZXdiQVE2SXNxWWI0aWF2T1RfNllFUWxrR2l6bmdhY0VIa2ZuSGNpNUZYdnFWd0VzdThkMWJfa1NJM0YyNTk0TXlj?oc=5\" target=\"_bla",
+      "id": "rss_1797972965387_4",
+      "headline": "[2026 코스피 결산①] 4200→9300→4500…증시 역사 새로 쓴 극단의 한 해 - 프라임경제",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFA4bUcxZTl5RjBscm5VSXBZUEZzcHF1MnBMX1ZpQ3ZVWWhEbmlPTTJoOGFDVXAzdzVwZ2p0M0JEZHZaSEdNVU9ZdWNWQm8zQ19LOGdVekdYRWtfWlNZcy15UVdsaENaWl9HbldKbA?",
       "insight": null,
-      "source": "포커스온경제",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sUHh4TEE5bXdRMHhoazJIYl9xbGhhZXdiQVE2SXNxWWI0aWF2T1RfNllFUWxrR2l6bmdhY0VIa2ZuSGNpNUZYdnFWd0VzdThkMWJfa1NJM0YyNTk0TXlj?oc=5",
-      "publishedAt": "2026-12-22T06:56:10.000Z",
-      "category": "sector",
-      "categoryLabel": "섹터",
-      "sentiment": "negative",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1797952250953_4",
-      "headline": "[마감시황] 코스피 5200선 내줬다…美 수출통제 직격탄 - 자본시장뉴스",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vVWthSVFyaUhhX3ZiSTctaVJqTm5jVXBtMkg0bGw1Qkctc1pmWDNDcDByVHVfSVhGZnl1TTRqYnlwcGVJaVN4S0xHMlljbmk2VVA3WnVLWmdYMEZLczBtQ2UzTHlxcmNl?oc=5\" ",
-      "insight": null,
-      "source": "자본시장뉴스",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vVWthSVFyaUhhX3ZiSTctaVJqTm5jVXBtMkg0bGw1Qkctc1pmWDNDcDByVHVfSVhGZnl1TTRqYnlwcGVJaVN4S0xHMlljbmk2VVA3WnVLWmdYMEZLczBtQ2UzTHlxcmNl?oc=5",
-      "publishedAt": "2026-12-22T14:01:23.000Z",
+      "source": "프라임경제",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4bUcxZTl5RjBscm5VSXBZUEZzcHF1MnBMX1ZpQ3ZVWWhEbmlPTTJoOGFDVXAzdzVwZ2p0M0JEZHZaSEdNVU9ZdWNWQm8zQ19LOGdVekdYRWtfWlNZcy15UVdsaENaWl9HbldKbA?oc=5",
+      "publishedAt": "2026-12-22T07:34:12.000Z",
       "category": "macro",
       "categoryLabel": "거시경제",
       "sentiment": "neutral",
@@ -582,7 +582,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1797952253109_0",
+      "id": "rss_1797972966247_0",
       "headline": "iM증권, 시장금리보다 1.5%p 높은 국고채 선보여 - 메트로신문",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pc25MTTdseC1XeE1jeS1Zb090NEVGazJnaFVWRF9nbmtnSzRKTjNzUi1CcWdrUDlXYzR5eEpNTC1sS0dYTGwwUGxCeTFiTzExcm1USlZvUkd1VUZWSUVIeg?oc=5\" target=\"_b",
       "insight": null,
@@ -598,7 +598,23 @@
       "isMockData": false
     },
     {
-      "id": "rss_1797952253109_1",
+      "id": "rss_1797972966247_1",
+      "headline": "美 12월 소비자신뢰지수 92.2로 급락…주가 하락·금리 인상 우려 - 연합인포맥스",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5FT0VJY2c0eTAyNi1wRXNXTWRMZXVqUG1CSWFMQkcybVFLQTV3bzZUcWhXdEh3VV9YR2U1RjFxS2d1ZnYwU25fbDlmNElRLWJIc3k5OWVYa0pWZjlfMVl1Q09IWUpUTUZ0RERZZ3N",
+      "insight": null,
+      "source": "연합인포맥스",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FT0VJY2c0eTAyNi1wRXNXTWRMZXVqUG1CSWFMQkcybVFLQTV3bzZUcWhXdEh3VV9YR2U1RjFxS2d1ZnYwU25fbDlmNElRLWJIc3k5OWVYa0pWZjlfMVl1Q09IWUpUTUZ0RERZZ3NEc0M?oc=5",
+      "publishedAt": "2026-12-22T17:25:24.000Z",
+      "category": "fed",
+      "categoryLabel": "연준",
+      "sentiment": "negative",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1797972966247_2",
       "headline": "[채권/외환] 뉴욕 증시 반등에 10년물 금리 5% 돌파…달러는 약세 - 뉴스핌",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE96TmQ2QjRiSEprQXlscTF2TlhMYTJEV284M2NxV0R2QTg1ekpzUE1YbG5IWHdJSHc2ZXV3YzNvZ0JLbjhBc1VUVVN5Sm90Q0E3WlVLOFBHNFJIdnhy?oc=5\" target=\"_blank\"&",
       "insight": null,
@@ -614,7 +630,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1797952253109_2",
+      "id": "rss_1797972966247_3",
       "headline": "[김대준의 증시산책] 기준금리 '인상' vs 시장금리 '인하'…엇갈린 상황서 살아남을 업종은 - 주간한국",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9tcW13V2tJZVVzNEFnV2h0TXNSTnlUTUkyZW1rejJQRzR4NWNidVd5UFNxUHYtRnZGMEZEbFdzSlR2QkxBb19KYmFTV1ZEVEtSbHBsQzgzM3ZYZDNDM2dYbWxqSUh4MHhKN3p6OGh",
       "insight": null,
@@ -630,29 +646,13 @@
       "isMockData": false
     },
     {
-      "id": "rss_1797952253109_3",
-      "headline": "\"비트코인 하락, 美 증시·국채금리 약세 신호될 수 있어\" - 블루밍비트",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzMG43d1QycVBacWVEZ3FCUlRxUk45MkpyRjZWWVRBdHRFcG1faTFrUFVyY1g0cG8zaThrRDkzQWpxSTBpMTdCMG92MUJ3YUhh?oc=5\" target=\"_blank\"&gt;\"비트코인 하락, 美 증",
+      "id": "rss_1797972966247_4",
+      "headline": "연준의 금리 인상, 주식시장에 호재일까 악재일까? - CME Group",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQOTlVUl9ReVhQRk1wSGVsdGNPblhZWDM3bHBLaFpDSkg0MHl6aVVxRFl1OFZnUWpBWGo2c1JmbktzOHhZRmQtcllRVjZHamdOcTdsdm00M0VHdHFHOTZwdDk0WG1UOVlsNXhuNnR",
       "insight": null,
-      "source": "블루밍비트",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzMG43d1QycVBacWVEZ3FCUlRxUk45MkpyRjZWWVRBdHRFcG1faTFrUFVyY1g0cG8zaThrRDkzQWpxSTBpMTdCMG92MUJ3YUhh?oc=5",
-      "publishedAt": "2026-12-22T11:19:56.000Z",
-      "category": "fed",
-      "categoryLabel": "연준",
-      "sentiment": "negative",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1797952253109_4",
-      "headline": "미국 금리 뛰고 한국 금리 내렸다…국내 증시 업종별 희비 갈리나 - 핀포인트뉴스",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1ma3VwRVpnX3ZGSUZNYjc2Zy16RXlHYXNVTmd3QTJpeDJGbnF3STlvUy1UNkVqQkhPQS1lcGZYSHdVMFMwWlg4aWU2cVZtYnlXNGstQXE3RzJuMkVRZVBEbjlXT1lYeU0teWN0VTZ",
-      "insight": null,
-      "source": "핀포인트뉴스",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ma3VwRVpnX3ZGSUZNYjc2Zy16RXlHYXNVTmd3QTJpeDJGbnF3STlvUy1UNkVqQkhPQS1lcGZYSHdVMFMwWlg4aWU2cVZtYnlXNGstQXE3RzJuMkVRZVBEbjlXT1lYeU0teWN0VTZ2b2xDLXfSAXdBVV95cUxOcHh1SjBHODdIVU1mcjNrck92RDV6SHpNYVFtV2ZDYVhOU2twd2VpT01icVBzYzI5NW0zWXA0QXFMemd6dDkyTXB3SzEtVnVydkRwRFdkNENXQW9hYm8zSDh6VjBFUmNUQk82SVhSdXoxcDRncmh0QQ?oc=5",
-      "publishedAt": "2026-12-21T23:01:32.000Z",
+      "source": "CME Group",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOTlVUl9ReVhQRk1wSGVsdGNPblhZWDM3bHBLaFpDSkg0MHl6aVVxRFl1OFZnUWpBWGo2c1JmbktzOHhZRmQtcllRVjZHamdOcTdsdm00M0VHdHFHOTZwdDk0WG1UOVlsNXhuNnRROXBoeEgzYTlZX2FSSlFoZFZ3blVYR0lvVkU?oc=5",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
       "category": "fed",
       "categoryLabel": "연준",
       "sentiment": "neutral",
@@ -662,7 +662,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1797952253875_0",
+      "id": "rss_1797972967003_0",
       "headline": "[2027 경제정책] 코스닥 승강제 상반기 윤곽…상폐 기준도 바뀐다 - 연합뉴스",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9udFJ1Ujk4QWJsUFdDV2pMQ01ma2tIdENpVFRxTUtiaHd0cTB6ODBKOWhvcjBBaDNCeEtBMzdqLVQzR2tIU1l5TVA3YmNWbXotWnNyM3hSUTFrSXfSAWBBVV95cUxQVjlFdVVUNHZ",
       "insight": null,
@@ -678,7 +678,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1797952253876_1",
+      "id": "rss_1797972967003_1",
       "headline": "[2027 경제정책] ’코스닥 승강제’ 상반기 윤곽…상폐 기준 구체화 - 연합뉴스TV",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUVpfRkx2UktrQjhuQUFPNHZ4b3J5MUMzVl8zWGx2SllNT0tma2FMMkYydGppTnkyUkJNbTFfTUcxUEtZWGs1c2lJUFo3YnNzRlB6UDlmcUxmQlNucHRHaUxNci1PSnc?oc=5\" t",
       "insight": null,
@@ -694,7 +694,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1797952253876_2",
+      "id": "rss_1797972967003_2",
       "headline": "[2027 경제정책] 국장 장기투자에 세제 혜택…코스닥 개편·주가 누르기 차단 - 메트로신문",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QeUxjaHI0Z2lMcEFXcnYtTEdQSkhvOVFNUTV3OHAtM0V5V01vQkxUcXRQb0E0Ty1QeDg1cTFlV0ozQnRVaHg5bXZLUm81Uks3dUlRSmVocHNJdmxvVGw0NA?oc=5\" target=\"_b",
       "insight": null,
@@ -710,13 +710,13 @@
       "isMockData": false
     },
     {
-      "id": "rss_1797952253876_3",
-      "headline": "[2027 경제정책]주가누르기 ‘우회 꼼수’ 막고 코스닥 키운다 - 아시아경제",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FcnlfcUVteER4YWZ2VWExODBvMGlocGZtaHRjendnQzROSmROUmVIa2gwNGdpcWQteUp4TXZ5X09RbkxtV1o0MTVJbzJnUFVsN0hmMmx6VUdkdkdHMjFDRmxR?oc=5\" target=\"",
+      "id": "rss_1797972967003_3",
+      "headline": "국장 장투하면 세제 혜택 추진…코스닥 체질 바꾸고 ‘주가 누르기’ 막는다 - 매일경제",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TNk5maV9Bb2t6aWZMelpJNDAwOUVzcUU1aHFONTFWcDhkd0dLSmFaV1EtWTN2bWY3OXZuS2xBU2xkRnhpa0Uxd0w3Z0xJNnhGckdfOA?oc=5\" target=\"_blank\"&gt;국장 장투하면",
       "insight": null,
-      "source": "아시아경제",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FcnlfcUVteER4YWZ2VWExODBvMGlocGZtaHRjendnQzROSmROUmVIa2gwNGdpcWQteUp4TXZ5X09RbkxtV1o0MTVJbzJnUFVsN0hmMmx6VUdkdkdHMjFDRmxR?oc=5",
-      "publishedAt": "2026-12-22T01:31:22.000Z",
+      "source": "매일경제",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TNk5maV9Bb2t6aWZMelpJNDAwOUVzcUU1aHFONTFWcDhkd0dLSmFaV1EtWTN2bWY3OXZuS2xBU2xkRnhpa0Uxd0w3Z0xJNnhGckdfOA?oc=5",
+      "publishedAt": "2026-12-22T06:26:01.000Z",
       "category": "macro",
       "categoryLabel": "거시경제",
       "sentiment": "neutral",
@@ -726,7 +726,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1797952253876_4",
+      "id": "rss_1797972967003_4",
       "headline": "[2027 경제정책방향] 코스닥 승강제 상반기 윤곽⋯'주가 누르기' 예외 요건 강화 - 아이뉴스24",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE00Q01lQl9XNG1oNWE2Y1FzNkh2VkROTE1ZbkhCT3ctRFJaaXBmd3lzcEFEaXQ5TmZta2F1NFB1SGszNXFYSEhkZm1kQQ?oc=5\" target=\"_blank\"&gt;[2027 경제정책방향] 코스닥 승",
       "insight": null,
@@ -874,32 +874,32 @@
         "symbol": "SPY",
         "label": "S&P 500 ETF",
         "region": "US",
-        "price": 726.06,
-        "change": -5.42,
-        "changePercent": -0.741,
+        "price": 728.65,
+        "change": -2.83,
+        "changePercent": -0.3869,
         "high": 729.28,
-        "low": 725.8717,
+        "low": 724.55,
         "open": 729.28,
         "prevClose": 731.48,
-        "updatedAt": "2026-12-22T15:10:50.698Z",
+        "updatedAt": "2026-12-22T20:56:05.143Z",
         "isMockData": false
       },
       {
         "symbol": "QQQ",
         "label": "NASDAQ 100",
         "region": "US",
-        "price": 666.13,
-        "change": -11.86,
-        "changePercent": -1.7493,
+        "price": 669.15,
+        "change": -8.84,
+        "changePercent": -1.3039,
         "high": 670.58,
-        "low": 665.8301,
+        "low": 663.36,
         "open": 670.58,
         "prevClose": 677.99,
-        "updatedAt": "2026-12-22T15:10:51.011Z",
+        "updatedAt": "2026-12-22T20:56:05.461Z",
         "isMockData": false
       }
     ],
-    "collectedAt": "2026-12-22T15:10:51.809Z",
+    "collectedAt": "2026-12-22T20:56:06.245Z",
     "provider": "finnhub",
     "isMockData": false
   }
