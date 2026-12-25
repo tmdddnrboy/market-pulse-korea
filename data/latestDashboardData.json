@@ -1,12 +1,12 @@
 {
   "_meta": {
     "schemaVersion": "4.0",
-    "generatedAt": "2026-12-25T19:59:30.035Z",
+    "generatedAt": "2026-12-25T23:47:22.363Z",
     "generatedBy": "scripts/updateDashboardData.js",
     "status": "degraded",
     "dataDisclaimer": "이 데이터는 최대 30~60분 지연될 수 있으며, 일부 항목은 누락되거나 부정확할 수 있습니다. 투자 참고용 정보이며 매수·매도를 추천하지 않습니다.",
     "sources": {
-      "news": "google_news_rss (무료)",
+      "news": "mock (기존 유지)",
       "riskCalendar": "mock (기존 유지)",
       "aiSummary": "mock (기존 유지)",
       "disclosures": "mock (기존 유지)",
@@ -27,7 +27,7 @@
         "message": "HTTP 400: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyB7MCJh11997z9Kaw4pBzbDtH_ZwqpS8YU — {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/googl"
       }
     ],
-    "nextUpdateAt": "2026-12-25T20:29:30.035Z"
+    "nextUpdateAt": "2026-12-26T00:17:22.363Z"
   },
   "overview": {
     "id": "market_overview",
@@ -874,32 +874,32 @@
         "symbol": "SPY",
         "label": "S&P 500 ETF",
         "region": "US",
-        "price": 740.27,
-        "change": 5.83,
-        "changePercent": 0.7938,
+        "price": 740.23,
+        "change": 5.79,
+        "changePercent": 0.7884,
         "high": 740.47,
         "low": 736.27,
-        "open": 736.63,
+        "open": 736.62,
         "prevClose": 734.44,
-        "updatedAt": "2026-12-25T19:59:23.138Z",
+        "updatedAt": "2026-12-25T23:46:25.536Z",
         "isMockData": false
       },
       {
         "symbol": "QQQ",
         "label": "NASDAQ 100",
         "region": "US",
-        "price": 680.88,
-        "change": 3.62,
-        "changePercent": 0.5345,
+        "price": 680.84,
+        "change": 3.58,
+        "changePercent": 0.5286,
         "high": 683.4863,
         "low": 678.54,
-        "open": 679.06,
+        "open": 679.05,
         "prevClose": 677.26,
-        "updatedAt": "2026-12-25T19:59:23.406Z",
+        "updatedAt": "2026-12-25T23:46:25.753Z",
         "isMockData": false
       }
     ],
-    "collectedAt": "2026-12-25T19:59:24.141Z",
+    "collectedAt": "2026-12-25T23:46:26.410Z",
     "provider": "finnhub",
     "isMockData": false
   }
