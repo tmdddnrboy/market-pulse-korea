@@ -1,12 +1,12 @@
 {
   "_meta": {
     "schemaVersion": "4.0",
-    "generatedAt": "2026-12-25T23:47:22.363Z",
+    "generatedAt": "2026-12-26T03:59:17.932Z",
     "generatedBy": "scripts/updateDashboardData.js",
     "status": "degraded",
     "dataDisclaimer": "이 데이터는 최대 30~60분 지연될 수 있으며, 일부 항목은 누락되거나 부정확할 수 있습니다. 투자 참고용 정보이며 매수·매도를 추천하지 않습니다.",
     "sources": {
-      "news": "mock (기존 유지)",
+      "news": "google_news_rss (무료)",
       "riskCalendar": "mock (기존 유지)",
       "aiSummary": "mock (기존 유지)",
       "disclosures": "mock (기존 유지)",
@@ -27,7 +27,7 @@
         "message": "HTTP 400: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyB7MCJh11997z9Kaw4pBzbDtH_ZwqpS8YU — {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/googl"
       }
     ],
-    "nextUpdateAt": "2026-12-26T00:17:22.363Z"
+    "nextUpdateAt": "2026-12-26T04:29:17.932Z"
   },
   "overview": {
     "id": "market_overview",
@@ -502,7 +502,23 @@
   ],
   "news": [
     {
-      "id": "rss_1798228763326_0",
+      "id": "rss_1798257551017_0",
+      "headline": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데 - 매일경제 마켓",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUVjFOazd3X1NxTlNaaTZhcEhlb0tMVUtxYUtZLW41VUxrNmZiWUd0dzZ6ME5LR1RSZ21ERWZ1ZmQwTVNwQV82RTRzY2hiX3lsbnc?oc=5\" target=\"_blank\"&gt;“산타가 코스닥에 ",
+      "insight": null,
+      "source": "매일경제 마켓",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUVjFOazd3X1NxTlNaaTZhcEhlb0tMVUtxYUtZLW41VUxrNmZiWUd0dzZ6ME5LR1RSZ21ERWZ1ZmQwTVNwQV82RTRzY2hiX3lsbnc?oc=5",
+      "publishedAt": "2026-12-25T22:02:57.000Z",
+      "category": "macro",
+      "categoryLabel": "거시경제",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1798257551017_1",
       "headline": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시 - 연합뉴스",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeGpKT2o4WThwVGJXSDdObEdkWVFNcEpJSmVtNnZ0ZzVnbS1qT0lFVXpXWkRUSWJWLUN1REJwcUI3cUtJemVveDNsZjlRcDVzdmdNSDdOVlNMQ0k?oc=5\" target=\"_blank\"&g",
       "insight": null,
@@ -518,7 +534,23 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798228763326_1",
+      "id": "rss_1798257551017_2",
+      "headline": "[2026 금융 결산①] 9000→5000…천당과 지옥 오간 '롤러코스피' - 뉴시안",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE02TjNhWkVGRDFGamNkb0Nkb0NDNGxxTFprNDlJeTFaWHVfMm1Gdk92eldmYUVlSjZEZnUzNDBhck5Kc2NiTGppLThoY2ZZMWpwYWFVVWtiSHpIQUtWMHlOaFlEYVEzSVpqUGtISA?",
+      "insight": null,
+      "source": "뉴시안",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02TjNhWkVGRDFGamNkb0Nkb0NDNGxxTFprNDlJeTFaWHVfMm1Gdk92eldmYUVlSjZEZnUzNDBhck5Kc2NiTGppLThoY2ZZMWpwYWFVVWtiSHpIQUtWMHlOaFlEYVEzSVpqUGtISA?oc=5",
+      "publishedAt": "2026-12-25T21:40:31.000Z",
+      "category": "macro",
+      "categoryLabel": "거시경제",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1798257551017_3",
       "headline": "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로 갈까? - 강릉뉴스",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE16VHFOeW1ZeW12RGFuWkhDNlhTbzFjMmVxN2g0MVg1Tl9IRzc4T2J5eXJ2eUNfYWdzQnF5djNxSmYxVGZwX2lvTXpvUnZvTllHd0I4cmpJX0xWTlB6Mjh2WnhjWkMwYUx1OVhaYXF",
       "insight": null,
@@ -534,7 +566,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798228763326_2",
+      "id": "rss_1798257551017_4",
       "headline": "[증시-마감] 코스피, 0.44% 상승한 5,246.43 마감…미래대응기금 호재 - 연합인포맥스",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1zNXV6WU1PYnB4NEVRY1dxUmxhY0N5T25YTnlBWUo5ZU1ESzdfMWhRdGZaVlpqeFhueW0xenJqYmQ3cjI4dkUzUTFNZktZa0ZNdVhFX0NCZEZtMGpvWDlsYUlFREdGYVFXNThIejJ",
       "insight": null,
@@ -550,39 +582,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798228763326_3",
-      "headline": "코스피, 미 증시 강세에 상승…5,200선 재탈환 - 연합뉴스TV",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wTHV3TTk0ZUtHaWNZVUpoc3FzekExNGo0d3dobmFCSFJsUm1Rbm5RWmZtMG1KRlhCMWdmVHBXc2JWZ0IwLVB6ZTUzMkFQcE5xbXNRMFQxWDh2T2ZQMGxJRFk4ZEJYQkU?oc=5\" t",
-      "insight": null,
-      "source": "연합뉴스TV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wTHV3TTk0ZUtHaWNZVUpoc3FzekExNGo0d3dobmFCSFJsUm1Rbm5RWmZtMG1KRlhCMWdmVHBXc2JWZ0IwLVB6ZTUzMkFQcE5xbXNRMFQxWDh2T2ZQMGxJRFk4ZEJYQkU?oc=5",
-      "publishedAt": "2026-12-21T03:35:00.000Z",
-      "category": "macro",
-      "categoryLabel": "거시경제",
-      "sentiment": "positive",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1798228763326_4",
-      "headline": "아찔한 코스피, 9000 찍고 절벽으로…거래대금 ‘뚝’ [2026 증시 결산] - 시사오늘",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ub01GZExEbXdGMzQ4V1VpakpCdUMwS3VDTEpYMnpFbE5aREFHbFVwY0lWLW9LMEs0MHdqdndZS2w1UE5DanIyMjF3VHhkNVRyaldyd2FpQmg3SXR0TDNWNWc0bUVKVFIwV3JZ?oc",
-      "insight": null,
-      "source": "시사오늘",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ub01GZExEbXdGMzQ4V1VpakpCdUMwS3VDTEpYMnpFbE5aREFHbFVwY0lWLW9LMEs0MHdqdndZS2w1UE5DanIyMjF3VHhkNVRyaldyd2FpQmg3SXR0TDNWNWc0bUVKVFIwV3JZ?oc=5",
-      "publishedAt": "2026-12-25T00:00:00.000Z",
-      "category": "macro",
-      "categoryLabel": "거시경제",
-      "sentiment": "neutral",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1798228764101_0",
+      "id": "rss_1798257551853_0",
       "headline": "칩피크설·금리…주가는 앞당겨 반영했다 - 중앙일보",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RdGpsbEM2MVBYWmdHamNRanVubTl3ejhqMHM0Q2daTU50eTZXWkdqNXZDNHQzMkVYUUpCZzNoelVLVkRfS194bWduaHNzdnJ5eWtnT3JB?oc=5\" target=\"_blank\"&gt;칩피크설·",
       "insight": null,
@@ -598,7 +598,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798228764101_1",
+      "id": "rss_1798257551853_1",
       "headline": "[공동락의 금리산책] ‘엇박자’ 기준금리·시장금리…이제 끝 보인다 - 주간한국",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1LV3R2bFhIY0MwNC1MWmRab1o5eDBxVVRTNG5ZRlVrZ1c0ejdzWFZoVmc1Ti01LWYtX0VaWUVlbGVNdVRhN0ctcjZSRDZtOGl1OExWaHBEa21hMUtoUzNiSDIzTkNFT3k2NnJZdWc",
       "insight": null,
@@ -614,7 +614,23 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798228764101_2",
+      "id": "rss_1798257551853_2",
+      "headline": "“자산 가격에 낀 거품은 어느 정도 빠져… 내년 주식시장 반등 가능성 커” - 주간동아",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUkhVOTdSREZSbjQzMG01aFRZSjZ6bFpxSkxkV1RjOGxxSFVKYjEycXpodmt3SklMYkRRa3RoYndFY3owWkVsUmtGY05EcF9BbU9YX25RR216ZkRBNkF6X1QxaW5DYjlj?oc=5\" ",
+      "insight": null,
+      "source": "주간동아",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUkhVOTdSREZSbjQzMG01aFRZSjZ6bFpxSkxkV1RjOGxxSFVKYjEycXpodmt3SklMYkRRa3RoYndFY3owWkVsUmtGY05EcF9BbU9YX25RR216ZkRBNkF6X1QxaW5DYjlj?oc=5",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "category": "macro",
+      "categoryLabel": "거시경제",
+      "sentiment": "positive",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1798257551853_3",
       "headline": "5%대 진입한 미 국채 금리...1월 효과 기대할 수 있나 - 오피니언뉴스",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1tQm53ODM4clF2dzFvU0hBY25fSU1WV1oyTTdha0l0RmM5UG1ZUnRaV0QzMjQ1cU4tWEptbnRRYkFQNktXekQ5cWhCOFFKTk00b2Fra0h0U21WcnlqdVFreHJjZzd0WG1GR3Jvek5",
       "insight": null,
@@ -630,7 +646,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798228764101_3",
+      "id": "rss_1798257551853_4",
       "headline": "연준의 금리 인상, 주식시장에 호재일까 악재일까? - CME Group",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQOTlVUl9ReVhQRk1wSGVsdGNPblhZWDM3bHBLaFpDSkg0MHl6aVVxRFl1OFZnUWpBWGo2c1JmbktzOHhZRmQtcllRVjZHamdOcTdsdm00M0VHdHFHOTZwdDk0WG1UOVlsNXhuNnR",
       "insight": null,
@@ -646,23 +662,23 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798228764101_4",
-      "headline": "\"연준 금리 인상에 S&P500 내년 상반기 더 하락할 수도…배당주·금 등 주목\" - 연합인포맥스",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE8wS1A0OHFDRUpQTURiOHdZYVd5RG9DUmNZaks4bGtwRUdrcmotNWd1M0VKY0Utd2pkWmxEVzBVSjV6Z0VWMTd1a2FjNkdUT09Qa0Q0VVN6TnFyRWp6UDdIR2xaTVRSOFJEYm1XbS1",
+      "id": "rss_1798257552766_0",
+      "headline": "[경제뭔데]산타는 코스닥 시장에 선물을 두고 갔을까요 - 경향신문",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TQlJzLS0yS1U3M3VPRUw2Vm14ZmRrS3RtZ29sSkdhVFp3RHM5dDNVbGdwY0NGeXR1Ty1tVnJRUjZsQWtRMzB3aFcybmZBNUhYSTBJa1BSNjc3UdIBX0FVX3lxTE5mLU95b2JVSHE",
       "insight": null,
-      "source": "연합인포맥스",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wS1A0OHFDRUpQTURiOHdZYVd5RG9DUmNZaks4bGtwRUdrcmotNWd1M0VKY0Utd2pkWmxEVzBVSjV6Z0VWMTd1a2FjNkdUT09Qa0Q0VVN6TnFyRWp6UDdIR2xaTVRSOFJEYm1XbS14SkM?oc=5",
-      "publishedAt": "2026-12-24T00:24:59.000Z",
-      "category": "fed",
-      "categoryLabel": "연준",
-      "sentiment": "negative",
+      "source": "경향신문",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TQlJzLS0yS1U3M3VPRUw2Vm14ZmRrS3RtZ29sSkdhVFp3RHM5dDNVbGdwY0NGeXR1Ty1tVnJRUjZsQWtRMzB3aFcybmZBNUhYSTBJa1BSNjc3UdIBX0FVX3lxTE5mLU95b2JVSHE3WVpsT1BOOW1GR3k0eXJOR0RER1NEQWdtUnNTMVVHOTk2dVB2OWtzTXVxdFFmc3J3cXZ0UE1nUmt1bUFXUkV4eUI1WG9ZUWhwZmEwanBJ?oc=5",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "category": "macro",
+      "categoryLabel": "거시경제",
+      "sentiment": "neutral",
       "impact": "medium",
       "relatedTickers": [],
       "provider": "google_news_rss",
       "isMockData": false
     },
     {
-      "id": "rss_1798228764868_0",
+      "id": "rss_1798257552766_1",
       "headline": "코스닥 살리기 1년 '헛바퀴'… 시장 체질개선 못해 - 매일경제",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZWlVMN3JyTU9IZ0tRb19BMTB2Si1OY3NuUXduaFJjd1hnMWtUeVF1aU1acnlLdEFXdkZQY2t4cFFCb0RWdUZDdnBwLXh2aEEtOFE?oc=5\" target=\"_blank\"&gt;코스닥 살리기 1년",
       "insight": null,
@@ -678,7 +694,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798228764868_1",
+      "id": "rss_1798257552766_2",
       "headline": "[포토] 코스피 상승·코스닥 하락 마감 - 아주경제",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YdlBkVHc1NnIwMkIzYVdjQzI1OVNORUFMeUdjc2QzQ0hIN256UjFGa2kxTE1qR1VIMG9DNDZNbVBzb0RNYjFINVB6OGtHMFZYbnF2YTYzNkhFdw?oc=5\" target=\"_blank\"&gt",
       "insight": null,
@@ -694,7 +710,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798228764868_2",
+      "id": "rss_1798257552766_3",
       "headline": "제논, 코스닥 상장 첫날 장 초반 170% 급등 - 한국경제",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rODNNamd4TDU1Yjc1R0ZIMHV6RzZkbzY3WGR2YlBPR3h4QlFPMl9lUkw0OGplc09zdy1GeXFWSU9RQWZsX1hPVVlnS1hhN3oweDMwUW1RU1dNQQ?oc=5\" target=\"_blank\"&gt",
       "insight": null,
@@ -710,7 +726,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798228764868_3",
+      "id": "rss_1798257552766_4",
       "headline": "코스포, 2027년 경제정책방향 환영…“규제특례법 제정·코스닥 개편 속도 내야” - 매일일보",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zbXJ4QXRRY3I2R0FWMTZfaVRLNm1lU0hXUVFjdmpXbFAwWnRJdzM4NWJGZGM0ZUhoOFBEZnhBQjJqa3JyQ3Iyb25GYjQyUzZZTEEzWnpJVWxRSmlNbENkSEtJUW8?oc=5\" targe",
       "insight": null,
@@ -719,22 +735,6 @@
       "publishedAt": "2026-12-24T00:36:45.000Z",
       "category": "policy",
       "categoryLabel": "정책·규제",
-      "sentiment": "neutral",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1798228764868_4",
-      "headline": "[코스닥] 3.30포인트(0.45%) 내린 737.23 마감 - 서울경제",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBya1dIZzNUZG1uMThfOXBxQ3VtNlBJZ1VmTGc0RXhzSWJ5TGlleFlOTVdsUFlEMExNRUQ1UmJrQjBhMU50UjdmTXlrZnJIaUNKNkHSAVNBVV95cUxNQktob2VuRHNXZjM3SXdMTFU",
-      "insight": null,
-      "source": "서울경제",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBya1dIZzNUZG1uMThfOXBxQ3VtNlBJZ1VmTGc0RXhzSWJ5TGlleFlOTVdsUFlEMExNRUQ1UmJrQjBhMU50UjdmTXlrZnJIaUNKNkHSAVNBVV95cUxNQktob2VuRHNXZjM3SXdMTFU3blhKVEN6X1lUak5Zb3pUU0VRYUhwRUhHVzdmSXF5TWp2Q3RYdUJZbFh3Y1NySzJIT0hRX0NibUdIRQ?oc=5",
-      "publishedAt": "2026-12-24T06:35:19.000Z",
-      "category": "macro",
-      "categoryLabel": "거시경제",
       "sentiment": "neutral",
       "impact": "medium",
       "relatedTickers": [],
@@ -756,7 +756,7 @@
       "previous": "2.8%",
       "forecast": "2.7%",
       "actual": null,
-      "dDay": "D+576",
+      "dDay": "D+577",
       "source": "mock",
       "isMockData": true
     },
@@ -773,7 +773,7 @@
       "previous": "5.25~5.50%",
       "forecast": "5.25~5.50% (동결)",
       "actual": null,
-      "dDay": "D+561",
+      "dDay": "D+562",
       "source": "mock",
       "isMockData": true
     },
@@ -790,7 +790,7 @@
       "previous": null,
       "forecast": null,
       "actual": null,
-      "dDay": "D+560",
+      "dDay": "D+561",
       "source": "mock",
       "isMockData": true
     },
@@ -807,7 +807,7 @@
       "previous": "3.4%",
       "forecast": "2.5%",
       "actual": null,
-      "dDay": "D+562",
+      "dDay": "D+563",
       "source": "mock",
       "isMockData": true
     }
@@ -881,7 +881,7 @@
         "low": 736.27,
         "open": 736.62,
         "prevClose": 734.44,
-        "updatedAt": "2026-12-25T23:46:25.536Z",
+        "updatedAt": "2026-12-26T03:59:10.664Z",
         "isMockData": false
       },
       {
@@ -895,11 +895,11 @@
         "low": 678.54,
         "open": 679.05,
         "prevClose": 677.26,
-        "updatedAt": "2026-12-25T23:46:25.753Z",
+        "updatedAt": "2026-12-26T03:59:10.957Z",
         "isMockData": false
       }
     ],
-    "collectedAt": "2026-12-25T23:46:26.410Z",
+    "collectedAt": "2026-12-26T03:59:11.740Z",
     "provider": "finnhub",
     "isMockData": false
   }
