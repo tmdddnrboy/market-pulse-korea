@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schemaVersion": "4.0",
-    "generatedAt": "2026-12-30T15:44:19.235Z",
+    "generatedAt": "2026-12-30T21:44:43.007Z",
     "generatedBy": "scripts/updateDashboardData.js",
     "status": "degraded",
     "dataDisclaimer": "이 데이터는 최대 30~60분 지연될 수 있으며, 일부 항목은 누락되거나 부정확할 수 있습니다. 투자 참고용 정보이며 매수·매도를 추천하지 않습니다.",
@@ -27,7 +27,7 @@
         "message": "HTTP 400: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyB7MCJh11997z9Kaw4pBzbDtH_ZwqpS8YU — {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/googl"
       }
     ],
-    "nextUpdateAt": "2026-12-30T16:14:19.235Z"
+    "nextUpdateAt": "2026-12-30T22:14:43.007Z"
   },
   "overview": {
     "id": "market_overview",
@@ -502,7 +502,7 @@
   ],
   "news": [
     {
-      "id": "rss_1798645452584_0",
+      "id": "rss_1798667076388_0",
       "headline": "[사설] 환호가 절망으로, ‘증시의 정치화’가 낳은 롤러코스피 - 조선일보",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPbTJ4MURxTkNxaVdJck9PT0xiUlEwelhDbmRCVV9pWnIzaWViUXZLSDZicVFBMDVDVDlGWVR4QWRmZko4MjFfelg4RDN3ejVmSFVNaUhpdXlxc0pUTW1iQy1ZS3p1cXkxVmFjS3p",
       "insight": null,
@@ -518,7 +518,23 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798645452584_1",
+      "id": "rss_1798667076389_1",
+      "headline": "9천 찍었던 코스피…5,170선으로 올해 증시 마침표 - 연합뉴스TV",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SY09pTk1hZXRTb3kySnVlWUNsajNYa2ozMFNXUzExbFF4c1Q2TExuVTJUT3d3dUdnZTJrbktzMFJpc2h0aWdELWlKU2oxM1ZGNjd1akhSb25aMzZ5TmM3LUpiTWVQeFU?oc=5\" t",
+      "insight": null,
+      "source": "연합뉴스TV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SY09pTk1hZXRTb3kySnVlWUNsajNYa2ozMFNXUzExbFF4c1Q2TExuVTJUT3d3dUdnZTJrbktzMFJpc2h0aWdELWlKU2oxM1ZGNjd1akhSb25aMzZ5TmM3LUpiTWVQeFU?oc=5",
+      "publishedAt": "2026-12-30T11:35:00.000Z",
+      "category": "macro",
+      "categoryLabel": "거시경제",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1798667076389_2",
       "headline": "코스피, G20중 최고상승률인데 체감은 '뚝'…수치로 본 올해 증시 - 연합뉴스",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tZHMzM1M3aFZFSjFJRGpKYURGVDJnNVN0NXlSR3lmdG1KTmVJci1kTUZ1NUFnN2xXWmVLZnVkUEpab2dadnRHZnJueXZyQWNHTTRlWWMzVzBKTms?oc=5\" target=\"_blank\"&g",
       "insight": null,
@@ -534,23 +550,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798645452584_2",
-      "headline": "9천 찍었던 코스피…5,170선으로 ��해 증시 마침표 - 연합뉴스TV",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SY09pTk1hZXRTb3kySnVlWUNsajNYa2ozMFNXUzExbFF4c1Q2TExuVTJUT3d3dUdnZTJrbktzMFJpc2h0aWdELWlKU2oxM1ZGNjd1akhSb25aMzZ5TmM3LUpiTWVQeFU?oc=5\" t",
-      "insight": null,
-      "source": "연합뉴스TV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SY09pTk1hZXRTb3kySnVlWUNsajNYa2ozMFNXUzExbFF4c1Q2TExuVTJUT3d3dUdnZTJrbktzMFJpc2h0aWdELWlKU2oxM1ZGNjd1akhSb25aMzZ5TmM3LUpiTWVQeFU?oc=5",
-      "publishedAt": "2026-12-30T11:35:00.000Z",
-      "category": "macro",
-      "categoryLabel": "거시경제",
-      "sentiment": "neutral",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1798645452584_3",
+      "id": "rss_1798667076389_3",
       "headline": "코스피 올해 22.9% 상승·코스닥 15.8% 하락…증시 양극화 - 코리아리포트",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1KdEpIcms1bm1VUG95OWlLaC1HTUJDV1czaWZ1QWJYR3hJZHJVTm9MU0FhNElDbUpYOGc3OEtHR3hmenFTcEp2a2ZIWWIyX1RKQzdmYWRSYmVqazZMSUNES01JaWljVjZXZ0xXZHp",
       "insight": null,
@@ -566,7 +566,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798645452584_4",
+      "id": "rss_1798667076389_4",
       "headline": "[증시-마감] 코스피, '개인 1조 매수'에도 하락…5,177.80에 2026년 마감 - 연합인포맥스",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE43TmNTa2VKN05Bd3pOSW1RRUhkRENSX25FREZoXzFlX3F2SjRwY2k3M0F0QnlfeHdiSkhjdnNsM2xxamVoa3dHZFJHWlhUTWI0dUYzZ05Zd3g5WVVTN2FibWhLWXdlc2M2WVlJenB",
       "insight": null,
@@ -582,7 +582,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798645453404_0",
+      "id": "rss_1798667077194_0",
       "headline": "불확실성 큰 내년 금융시장···금리·주식 향방 ‘오리무중’ - 시사저널e",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE13WTViWUIxMnM4aXlGYVkzREVyUUFyY25qT1lienlDYkRBcjNHZHZfekFpRzh5NzQ3amR1S1ZER2c3ajN2c3ctRW9pTTlnaW5MdmNrek13bExkczlXRWtKckpoVVpWak4xbmltTHB",
       "insight": null,
@@ -598,7 +598,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798645453405_1",
+      "id": "rss_1798667077194_1",
       "headline": "실적·금리·AI 투자로 읽는 내년 시장 - 네이버페이 머니스토리",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qZHhGdW1oMlRQNWhBdjF5cGl1d2xFenRYblE4WGl5MTZhRlJOYTFONTgtNk45UEl1Z0J2MGJrNV9vR0dQWXd2MUw2Q0M4bWh6ZlNOWXd2UUI?oc=5\" target=\"_blank\"&gt;실적",
       "insight": null,
@@ -614,7 +614,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798645453405_2",
+      "id": "rss_1798667077194_2",
       "headline": "BTIG \"내년 시장 최대 위험은 금리 상승·주가 하락\" - 연합인포맥스",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1lYUNqaW91MDBKM3NCbmp3ejk1Q19SR3FfNXZLWTc0eWFmenFlajhfS2JuNld5YWNObzE2SWlkTDJFeHBuS1dfTERlekdHNGp2eFV0ZEFya3pyZC15aE1RV0xLcGJ3eExZdFRPbi1",
       "insight": null,
@@ -630,23 +630,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798645453405_3",
-      "headline": "美증시 내년 AI불확실성·금리인상·실적둔화 직면 - 연합뉴스",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jcFFfX2FwR1ZyUUp0Z1RyNXN1aTZyT3VmZjBlbXFnZnVleFZrcHg3S1AtYjJsdkJIX3pmNzYyR3F3WWJSZ3kwZHNQZnlEdjlPRXhzX1lYcFl0SWfSAWBBVV95cUxNRnJ1NWVDSER",
-      "insight": null,
-      "source": "연합뉴스",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jcFFfX2FwR1ZyUUp0Z1RyNXN1aTZyT3VmZjBlbXFnZnVleFZrcHg3S1AtYjJsdkJIX3pmNzYyR3F3WWJSZ3kwZHNQZnlEdjlPRXhzX1lYcFl0SWfSAWBBVV95cUxNRnJ1NWVDSERNUjNZZ0M2WmVXS1AtcTRDUUtZVUJacVc0Y2x4RW51TnZvTjk4bG5NLVZ4el82SUUyM2IwRDVOS0tJN3dXdkVrTVVHSGJUNl9NbEhSaWdPeVE?oc=5",
-      "publishedAt": "2026-12-29T01:20:55.000Z",
-      "category": "fed",
-      "categoryLabel": "연준",
-      "sentiment": "neutral",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1798645453405_4",
+      "id": "rss_1798667077194_3",
       "headline": "연준의 금리 인상, 주식시장에 호재일까 악재일까? - CME Group",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQOTlVUl9ReVhQRk1wSGVsdGNPblhZWDM3bHBLaFpDSkg0MHl6aVVxRFl1OFZnUWpBWGo2c1JmbktzOHhZRmQtcllRVjZHamdOcTdsdm00M0VHdHFHOTZwdDk0WG1UOVlsNXhuNnR",
       "insight": null,
@@ -662,7 +646,23 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798645454206_0",
+      "id": "rss_1798667077194_4",
+      "headline": "美증시 내년 AI불확실성·금리인상·실적둔화 직면 - 연합뉴스",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jcFFfX2FwR1ZyUUp0Z1RyNXN1aTZyT3VmZjBlbXFnZnVleFZrcHg3S1AtYjJsdkJIX3pmNzYyR3F3WWJSZ3kwZHNQZnlEdjlPRXhzX1lYcFl0SWfSAWBBVV95cUxNRnJ1NWVDSER",
+      "insight": null,
+      "source": "연합뉴스",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jcFFfX2FwR1ZyUUp0Z1RyNXN1aTZyT3VmZjBlbXFnZnVleFZrcHg3S1AtYjJsdkJIX3pmNzYyR3F3WWJSZ3kwZHNQZnlEdjlPRXhzX1lYcFl0SWfSAWBBVV95cUxNRnJ1NWVDSERNUjNZZ0M2WmVXS1AtcTRDUUtZVUJacVc0Y2x4RW51TnZvTjk4bG5NLVZ4el82SUUyM2IwRDVOS0tJN3dXdkVrTVVHSGJUNl9NbEhSaWdPeVE?oc=5",
+      "publishedAt": "2026-12-29T01:20:55.000Z",
+      "category": "fed",
+      "categoryLabel": "연준",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1798667078001_0",
       "headline": "[코스닥] 17.31포인트(2.27%) 오른 779.11 마감 - 서울경제",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BRkQxRFQ5TExxdExlUW1Hdm1UZDE2cEpGLWdJZGpFV3ZKclRac003WVJpaUg4ZmhnUTdYSGMyWmNKNV9Fbk8wOFFxOGlpaUtDSXfSAVNBVV95cUxPQUVHNjFxRHNXb21mS3NqaEN",
       "insight": null,
@@ -678,8 +678,24 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798645454206_1",
-      "headline": "코스피, 5,200선 회복…코스닥 3%대 급등 - 매일경제TV",
+      "id": "rss_1798667078001_1",
+      "headline": "[포토] 코스피 하락·코스닥 상승 마감 - 아주경제",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KdHkxWnBHUjhRN29hWkNCdUZad1I3ekZVS01EY1BvWmRHNHY4bWlBcmEwMWU1alljaF9WaFMxTE9TekhZLUJoajVad01tSmRremJ0VlZOelU3QQ?oc=5\" target=\"_blank\"&gt",
+      "insight": null,
+      "source": "아주경제",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KdHkxWnBHUjhRN29hWkNCdUZad1I3ekZVS01EY1BvWmRHNHY4bWlBcmEwMWU1alljaF9WaFMxTE9TekhZLUJoajVad01tSmRremJ0VlZOelU3QQ?oc=5",
+      "publishedAt": "2026-12-30T07:05:56.000Z",
+      "category": "macro",
+      "categoryLabel": "거시경제",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "relatedTickers": [],
+      "provider": "google_news_rss",
+      "isMockData": false
+    },
+    {
+      "id": "rss_1798667078001_2",
+      "headline": "코스피, 5,200선 회복…코스닥 3%대 급등 - ��일경제TV",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZQndpT2pnQXVZVWJDQXV5b0RPN3FuZ0hlVnVjRXB4QkJjTGxUQ0VIbU9hVTB0Z2Mxa1ItU2k2ckdJOGx1OWVDVzFJNGhMc2U2OV9PTUZ3Z0M4T28yNmZfN2VRUGJxVDJC?oc=5\" ",
       "insight": null,
       "source": "매일경제TV",
@@ -694,7 +710,7 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798645454206_2",
+      "id": "rss_1798667078002_3",
       "headline": "삼천당 20%·에코프로 7% '껑충'…코스닥, 하루 최고점서 마감 - 더팩트",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pZXpnQzI5emZUX2MwSzB0cGVyaDhabGxMUlpCdXE0eWN5dzdYUDJrY2dIdEo3T0IybjdCRXFYSGNtYlg5SnZpem44MDQ2NGNVZTk4MUxPeTZJZ9IBVEFVX3lxTFBfRTVyUndaN3J",
       "insight": null,
@@ -710,32 +726,16 @@
       "isMockData": false
     },
     {
-      "id": "rss_1798645454206_3",
-      "headline": "[포토] 코스피·코스닥, 내림세로 장 출발 - 천지일보",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1OM0w1aE52U3gybndac2dCLTNBTTFHb2pkMkE1YUp3d3o1LWtrRXc3b0E1SDBCcWx4MkQ0OW53MmZrbk1saVk3cTZSbWVvLU4zT3JSemlUaU9RaENKQlRUaXp3R2s1OUJRQnc?oc=",
+      "id": "rss_1798667078002_4",
+      "headline": "[포토] 코스피·코스닥 하락 출발 - 천지일보",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFAwUlU1QVptNkQ5ZFVfa0NGSVJEWGlHQ01LV09tUV9Ea0RlXzFvNVd6bEJUY1ZQR29CQ1JfQjBvLWt2WmVrekJMRm5naTJmTV8zRzc4Wkxab1VDVk9pTmZuN0lIMF84OFZRdkE?oc=",
       "insight": null,
       "source": "천지일보",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OM0w1aE52U3gybndac2dCLTNBTTFHb2pkMkE1YUp3d3o1LWtrRXc3b0E1SDBCcWx4MkQ0OW53MmZrbk1saVk3cTZSbWVvLU4zT3JSemlUaU9RaENKQlRUaXp3R2s1OUJRQnc?oc=5",
-      "publishedAt": "2026-12-30T00:43:32.000Z",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwUlU1QVptNkQ5ZFVfa0NGSVJEWGlHQ01LV09tUV9Ea0RlXzFvNVd6bEJUY1ZQR29CQ1JfQjBvLWt2WmVrekJMRm5naTJmTV8zRzc4Wkxab1VDVk9pTmZuN0lIMF84OFZRdkE?oc=5",
+      "publishedAt": "2026-12-30T00:57:01.000Z",
       "category": "macro",
       "categoryLabel": "거시경제",
-      "sentiment": "neutral",
-      "impact": "medium",
-      "relatedTickers": [],
-      "provider": "google_news_rss",
-      "isMockData": false
-    },
-    {
-      "id": "rss_1798645454206_4",
-      "headline": "반도체에 발목 잡힌 폐장일...코스피 내리고 코스닥 뛰었다 [마감시황] - 매일일보",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vMXc4SnpPSUd5dTNpRGt3c05PZEpvdWFreDdEVm81V2U1NnhBOHVFcTRkOGZFU19LLW9CQ1VkcnNZQTQ3S2hVa2xybXJtUWstaFJ0Mk5nMGRJdWxJV1lKNVNJZnI?oc=5\" targe",
-      "insight": null,
-      "source": "매일일보",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vMXc4SnpPSUd5dTNpRGt3c05PZEpvdWFreDdEVm81V2U1NnhBOHVFcTRkOGZFU19LLW9CQ1VkcnNZQTQ3S2hVa2xybXJtUWstaFJ0Mk5nMGRJdWxJV1lKNVNJZnI?oc=5",
-      "publishedAt": "2026-12-30T06:40:51.000Z",
-      "category": "sector",
-      "categoryLabel": "섹터",
-      "sentiment": "neutral",
+      "sentiment": "negative",
       "impact": "medium",
       "relatedTickers": [],
       "provider": "google_news_rss",
@@ -874,32 +874,32 @@
         "symbol": "SPY",
         "label": "S&P 500 ETF",
         "region": "US",
-        "price": 733.5,
-        "change": -2.77,
-        "changePercent": -0.3762,
+        "price": 729.61,
+        "change": -6.66,
+        "changePercent": -0.9046,
         "high": 736.9763,
-        "low": 733.1,
-        "open": 736.43,
+        "low": 726.931,
+        "open": 736.42,
         "prevClose": 736.27,
-        "updatedAt": "2026-12-30T15:44:12.274Z",
+        "updatedAt": "2026-12-30T21:44:36.034Z",
         "isMockData": false
       },
       {
         "symbol": "QQQ",
         "label": "NASDAQ 100",
         "region": "US",
-        "price": 672.64,
-        "change": -2.08,
-        "changePercent": -0.3083,
+        "price": 669.63,
+        "change": -5.09,
+        "changePercent": -0.7544,
         "high": 677.92,
-        "low": 671.74,
-        "open": 676.38,
+        "low": 665.42,
+        "open": 676.37,
         "prevClose": 674.72,
-        "updatedAt": "2026-12-30T15:44:12.497Z",
+        "updatedAt": "2026-12-30T21:44:36.291Z",
         "isMockData": false
       }
     ],
-    "collectedAt": "2026-12-30T15:44:13.145Z",
+    "collectedAt": "2026-12-30T21:44:36.963Z",
     "provider": "finnhub",
     "isMockData": false
   }
